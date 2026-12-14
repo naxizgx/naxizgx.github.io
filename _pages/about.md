@@ -18,8 +18,8 @@ Zero knowledge, communication security and authentication, content moderation
 
 ## Selected Publications
 
-1.	__G Zeng__, S Xu, X Chen, Z Huang, Y Liu, X Liu, SM Yiu, J Lai. [DAG-Based Proofs for CNF Relations Revisited: Generalization and More](https://eprint.iacr.org/2026/3325.pdf). PKC 2027.
-2.	W Kong, Z Huang, __G Zeng__, N Hu, X Wang. [Threshold Signatures with Pre-Constrained Private Accountability and Non-Frameability: Definitions and Constructions](https://eprint.iacr.org/2026/3326.pdf). PKC 2027.
+1.	__G Zeng__, S Xu, X Chen, Z Huang, Y Liu, X Liu, SM Yiu, J Lai. DAG-Based Proofs for CNF Relations Revisited: Generalization and More. PKC 2027.
+2.	W Kong, Z Huang, __G Zeng__*, N Hu, X Wang. Threshold Signatures with Pre-Constrained Private Accountability and Non-Frameability: Definitions and Constructions. PKC 2027.
 3.	Z Huang, J Lai, __G Zeng__*, J Weng. Mild Asymmetric Message Franking: Illegal-Messages-Only and Retrospective Content Moderation. ASIACRYPT 2024.
 4.	__G Zeng__, J Lai, Z Huang, L Zhang, X Wang, KY Lam, H Wang, J Weng. Non-interactive Zero-Knowledge Functional Proofs. ASIACRYPT 2023.
 5.	J Lai, __G Zeng__*, Z Huang, SM Yiu, X Mu, J Weng. Asymmetric group message franking: Definitions and constructions. EUROCRYPT 2023
