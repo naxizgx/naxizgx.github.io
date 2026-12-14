@@ -58,7 +58,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Numbered sections: a paper-like index in the margin of every heading.
+   Section markers: a small diamond keeps the paper-like rhythm without numbers.
    -------------------------------------------------------------------------- */
 
 .page__content h1,
@@ -75,15 +75,15 @@
 .page__content h2::before,
 .archive > h1:not(.page__title)::before,
 .archive > h2:not(.page__title)::before {
-  counter-increment: section;
-  content: counter(section, decimal-leading-zero);
-  margin-right: var(--space-3);
-  color: var(--accent);
-  font-family: var(--font-mono);
-  font-size: 0.72em;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  vertical-align: 0.12em;
+  content: "";
+  display: inline-block;
+  width: 0.48em;
+  height: 0.48em;
+  margin-right: 0.72em;
+  border-radius: 1px;
+  background-color: var(--accent);
+  transform: rotate(45deg);
+  vertical-align: 0.08em;
 }
 
 .page__content h3 {
