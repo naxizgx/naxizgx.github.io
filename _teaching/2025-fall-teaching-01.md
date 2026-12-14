@@ -1,5 +1,5 @@
 ---
-title: "Computational Complexity, Fall 2025"
+title: "Computational Complexity, Fall 2025/2026"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2025-fall-teaching-01
