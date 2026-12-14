@@ -63,13 +63,6 @@ the page still reads correctly when scripting is unavailable.
           {% if post.bibtexurl %}<li><a class="pub-link" href="{{ post.bibtexurl }}" target="_blank" rel="noopener">BibTeX</a></li>{% endif %}
         </ul>
       {% endif %}
-
-      {% if post.citation %}
-        <details class="archive__item-cite">
-          <summary>Cite</summary>
-          <p>{{ post.citation }}</p>
-        </details>
-      {% endif %}
     {% elsif post.collection == "teaching" %}
       <p class="archive__item-meta">
         {% if post.type %}<span class="archive__item-venue">{{ post.type }}</span>{% endif %}

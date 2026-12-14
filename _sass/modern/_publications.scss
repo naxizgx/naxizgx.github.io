@@ -273,52 +273,6 @@
   text-decoration: none;
 }
 
-.archive__item-cite {
-  margin-top: var(--space-3);
-}
-
-.archive__item-cite > summary {
-  display: inline-block;
-  color: var(--text-faint);
-  font-family: var(--font-mono);
-  font-size: var(--fs-xs);
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  list-style: none;
-  transition: color var(--dur) var(--ease);
-}
-
-.archive__item-cite > summary::-webkit-details-marker {
-  display: none;
-}
-
-.archive__item-cite > summary:hover,
-.archive__item-cite > summary:focus {
-  color: var(--accent);
-}
-
-.archive__item-cite > summary::before {
-  content: "+";
-  display: inline-block;
-  width: 1em;
-  color: var(--accent);
-}
-
-.archive__item-cite[open] > summary::before {
-  content: "\2212";
-}
-
-.archive__item-cite > p {
-  margin: var(--space-3) 0 0;
-  padding: var(--space-3) var(--space-4);
-  border-left: 2px solid var(--border-strong);
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-subtle);
-  color: var(--text-muted);
-  font-size: var(--fs-xs);
-  line-height: 1.7;
-}
-
 /* --------------------------------------------------------------------------
    Grid cards
    -------------------------------------------------------------------------- */
