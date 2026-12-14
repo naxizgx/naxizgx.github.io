@@ -6,8 +6,12 @@ permalink: /publication/2027-01-paper-PC-TAPS
 excerpt: 'This paper introduces pre-constrained threshold accountable and private signatures with private accountability and non-frameability.'
 date: 2027-01-01
 venue: 'PKC 2027'
+status: 'To appear'
 paperurl: 'https://eprint.iacr.org/2026/3326.pdf'
 citation: 'W Kong, Z Huang, G Zeng, N Hu, X Wang. Threshold signatures with pre-constrained private accountability and non-frameability: Definitions and constructions. PKC 2027.'
+selected: true
+selected_order: 2
+selected_citation: "W Kong, Z Huang, __G Zeng__*, N Hu, X Wang. Threshold Signatures with Pre-Constrained Private Accountability and Non-Frameability: Definitions and Constructions. PKC 2027."
 ---
 
 Prior threshold signature schemes can be mainly divided into two types: fully private and accountable. Boneh and Komlo (CRYPTO 2022) present the first scheme that achieves accountability and privacy simultaneously. Their solution introduces a special entity, the tracer, to ensure private accountability. However, the reliance on such a powerful and highly trusted tracer raises new security concerns, as its tracing capabilities could be misused or compromised.

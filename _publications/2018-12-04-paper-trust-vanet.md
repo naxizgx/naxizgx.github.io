@@ -6,7 +6,6 @@ permalink: /publication/2018-12-04-paper-trust-vanet
 excerpt: 'This paper is about anonymous counting problem in VANET.'
 date: 2018-12-04
 venue: 'IEEE Transactions on Vehicular Technology'
-# slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/8476876/'
 citation: 'CY Yeung, LCK Hui, TW Chim, SM Yiu, G Zeng, J Chen. Anonymous counting problem in trust level warning system for VANET. IEEE Transactions on Vehicular Technology 68(1):34-48(2018).'
 ---

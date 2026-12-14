@@ -5,8 +5,6 @@
 
 {% include seo.html %}
 
-<link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
-
 <!--
   Resolve the colour theme before the stylesheet is parsed so the first paint
   already uses the right palette. An explicit choice wins; otherwise the operating

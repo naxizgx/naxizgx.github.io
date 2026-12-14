@@ -1,0 +1,86 @@
+/* Print-friendly academic pages. */
+@media print {
+  :root,
+  html[data-theme="dark"] {
+    --bg: #ffffff;
+    --bg-elevated: #ffffff;
+    --bg-subtle: #ffffff;
+    --text: #000000;
+    --text-muted: #333333;
+    --text-faint: #555555;
+    --border: #cccccc;
+    --border-strong: #999999;
+    --accent: #000000;
+    --accent-hover: #000000;
+  }
+
+  body {
+    padding-top: 0;
+    background: #ffffff;
+    color: #000000;
+    font-size: 10.5pt;
+  }
+
+  .masthead,
+  .site-sidebar,
+  .page__footer,
+  .no-print,
+  #pub-sidebar,
+  .archive__item-links,
+  .theme-toggle,
+  .skip-link {
+    display: none !important;
+  }
+
+  #main {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+
+  #main > .page,
+  #main > .archive,
+  #pub-content,
+  #pub-list {
+    display: block;
+    max-width: none;
+    width: 100%;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .pub-item,
+  .cv-entry,
+  .selected-publications > li,
+  .archive-item {
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: underline;
+  }
+
+  .archive__item-cite {
+    display: block;
+  }
+
+  .archive__item-cite > summary {
+    display: none;
+  }
+
+  .archive__item-cite > p {
+    border-left: 0;
+    background: transparent;
+  }
+}

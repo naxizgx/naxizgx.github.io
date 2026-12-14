@@ -6,7 +6,6 @@ permalink: /publication/2018-04-09-paper-cloud
 excerpt: 'This paper is about verifiable elastic net among multiple institutions.'
 date: 2018-04-09
 venue: 'Journal of Computer Security'
-# slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://sage.cnpereading.com/paragraph/article/?doi=10.3233/JCS-171107'
 citation: 'J Zhang, M He, G Zeng, SM Yiu. Privacy-preserving verifiable elastic net among multiple institutions in the cloud. Journal of Computer Security 26(6):791-815(2018).'
 ---

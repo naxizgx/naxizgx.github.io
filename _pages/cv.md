@@ -9,51 +9,28 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in department of computer science, HKU, 2015-2020
+## Education
+* Ph.D. in Computer Science, The University of Hong Kong, 2015-2020
   * Supervisor: Prof. S.M. Yiu
-<!-- * M.S. in Jekyll, GitHub University, 2014 -->
-* B.S. in Huazhong University of Science and Technology, 2011-2015
+* B.Eng. in Information Security, Huazhong University of Science and Technology, 2011-2015
 
-Work experience
-======
-* 2025/05-Now: Associate Professor, SYSU
+## Work Experience
+* 2025/05-Present: Associate Professor, Sun Yat-sen University
+* 2020/03-2025/03: Assistant Researcher, Pengcheng Laboratory
 
-* 2020/03-2025/03: Assistant Researcher, Pengcheng Laboratory 
+## Research Interests
+Zero knowledge, communication security and authentication, content moderation
 
-<!-- * Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git -->
-  
-<!-- Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3 -->
-
-Publications
-======
+## Publications
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-<!-- Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul> -->
-  
-Teaching
-======
+
+## Teaching
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-<!-- Service and leadership
-======
-* Currently signed in to 43 different slack teams -->
+
+<div class="cv-actions no-print">
+  <button class="btn btn--primary" type="button" aria-label="Print or save CV as PDF" onclick="window.print()">Print / Save as PDF</button>
+</div>

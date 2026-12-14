@@ -1,22 +1,11 @@
 ---
-title: "C++, Spring, 2026"
+title: "C++, Spring 2026"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2026-spring-teaching-01
-venue: "SYSU, school of cyber science and technology"
+venue: "School of Cyber Science and Technology, Sun Yat-sen University"
 date: 2026-03-01
-location: "Shenzhen, CN"
+location: "Shenzhen, China"
 ---
 
-TBA
-
-<!-- Computational complexity theory -->
-
-<!-- Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-====== -->
+Undergraduate course on programming in C++.

@@ -5,11 +5,15 @@ category: conferences
 permalink: /publication/2022-12-paper-DAG
 excerpt: 'This paper is about the composition of Sigma protocols for relations in CNF.'
 
+math: true
 date: 2022-12-05
 venue: 'ASIACRYPT 2022'
 paperurl: 'https://eprint.iacr.org/2022/1569'
 slidesurl: 'https://iacr.org/submit/files/slides/2022/asiacrypt/asiacrypt2022/276/slides.pdf'
 citation: 'G Zeng, J Lai, Z Huang, Y Wang, Z Zheng. DAG-Σ: A DAG-based Sigma protocol for relations in CNF. ASIACRYPT 2022'
+selected: true
+selected_order: 7
+selected_citation: "__G Zeng__, J Lai, Z Huang, Y Wang, Z Zheng. DAG-Σ: A DAG-Based Sigma Protocol for Relations in CNF. ASIACRYPT 2022"
 ---
 At CRYPTO 1994, Cramer, Damg{\aa}rd and Schoenmakers proposed a general method to construct proofs of  knowledge (PoKs), especially for $k$-out-of-$n$ partial knowledge, of which relations can be expressed in disjunctive normal form (DNF). Since then, proofs of $k$-out-of-$n$ partial knowledge have attracted much attention and some efficient constructions have been proposed. However, many practical scenarios require efficient PoK protocols for partial knowledge in other forms.
 

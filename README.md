@@ -9,7 +9,7 @@ A personal academic homepage built on Jekyll and published with GitHub Pages.
 | `_pages/` | Standalone pages: home, publications, teaching, CV |
 | `_publications/` | One Markdown file per paper |
 | `_teaching/` | One Markdown file per course |
-| `_data/` | Site data: navigation, author details, CV data |
+| `_data/` | Site data: navigation and UI text |
 | `images/`, `files/` | Portraits, favicons and downloadable PDFs |
 | `backups/` | Compressed snapshots of the site (not published) |
 

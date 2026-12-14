@@ -6,7 +6,6 @@ permalink: /publication/2023-07-04-paper-puzzle
 excerpt: 'This paper is about strongly nonoutsourceable scratch-off puzzles in blockchain.'
 date: 2023-07-04
 venue: 'Soft Computing'
-# slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://link.springer.com/article/10.1007/s00500-023-08753-1'
 citation: 'G Zeng, Z Huang, Y Wang, X Mu, C Zhang. Strongly nonoutsourceable scratch-off puzzles in blockchain. Soft Computing 27 (17), 11941-11960 (2023).'
 ---

@@ -30,6 +30,14 @@
    Refinement rail
    -------------------------------------------------------------------------- */
 
+.filter-status {
+  margin: 0 0 var(--space-4);
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.02em;
+}
+
 .filter-section {
   margin-bottom: var(--space-5);
 }
@@ -180,6 +188,13 @@
 .archive__item-title a:focus {
   color: var(--accent);
   text-decoration: none;
+}
+
+.archive__item-authors {
+  margin: 0 0 var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.6;
 }
 
 .archive__item-meta {

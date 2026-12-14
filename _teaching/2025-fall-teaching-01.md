@@ -1,22 +1,11 @@
 ---
-title: "Computational complexity, Fall, 2025"
+title: "Computational Complexity, Fall 2025"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2025-fall-teaching-01
-venue: "SYSU, school of cyber science and technology"
+venue: "School of Cyber Science and Technology, Sun Yat-sen University"
 date: 2025-09-01
-location: "Shenzhen, CN"
+location: "Shenzhen, China"
 ---
 
-TBA
-
-<!-- Computational complexity theory -->
-
-<!-- Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-====== -->
+Undergraduate course on computational complexity theory.

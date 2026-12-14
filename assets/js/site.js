@@ -32,10 +32,25 @@
   }
 
   var toggle = document.getElementById('theme-toggle');
+
+  function syncToggle() {
+    if (!toggle) {
+      return;
+    }
+    var isDark = root.getAttribute('data-theme') === 'dark';
+    var label = isDark ? 'Switch to light theme' : 'Switch to dark theme';
+    toggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+    toggle.setAttribute('aria-label', label);
+    toggle.setAttribute('title', label);
+  }
+
+  syncToggle();
+
   if (toggle) {
     toggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
+      syncToggle();
       try {
         window.localStorage.setItem(STORAGE_KEY, next);
       } catch (error) {
@@ -47,6 +62,7 @@
   function followSystem(event) {
     if (!storedTheme()) {
       applyTheme(event.matches ? 'dark' : 'light');
+      syncToggle();
     }
   }
 
@@ -75,6 +91,7 @@
   var items = list('.pub-item');
   var sections = list('.category-section');
   var groups = list('.filter-items');
+  var status = document.getElementById('pub-status');
   var selection = {};
 
   groups.forEach(function (group) {
@@ -89,14 +106,21 @@
   }
 
   function refresh() {
+    var visibleCount = 0;
     items.forEach(function (item) {
       var visible = isMatch(item);
       item.classList.toggle('is-hidden', !visible);
+      if (visible) {
+        visibleCount += 1;
+      }
     });
     sections.forEach(function (section) {
       var remaining = section.querySelectorAll('.pub-item:not(.is-hidden)').length;
       section.classList.toggle('is-hidden', remaining === 0);
     });
+    if (status) {
+      status.textContent = 'Showing ' + visibleCount + ' of ' + items.length + ' publications';
+    }
   }
 
   groups.forEach(function (group) {

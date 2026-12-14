@@ -71,6 +71,7 @@ which keeps a filter value and the metadata it matches in step.
   </aside>
 
   <div id="pub-list">
+    <p id="pub-status" class="filter-status" role="status" aria-live="polite"></p>
     {% for category in site.publication_category %}
       {% assign shown = false %}
       {% for post in site.publications reversed %}

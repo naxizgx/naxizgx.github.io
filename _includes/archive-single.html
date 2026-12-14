@@ -43,10 +43,14 @@ the page still reads correctly when scripting is unavailable.
     </h2>
 
     {% if is_publication %}
+      {% if post.citation %}
+        <p class="archive__item-authors">{{ post.citation | split: ". " | first }}</p>
+      {% endif %}
       <p class="archive__item-meta">
         {% if canonical_venue != "" %}<span class="archive__item-venue">{{ canonical_venue }}</span>{% endif %}
         {% if post.date %}<span class="archive__item-date">{{ post.date | date: "%Y" }}</span>{% endif %}
       </p>
+      {% if post.status %}<p class="archive__item-status">{{ post.status }}</p>{% endif %}
 
       {% if post.excerpt %}
         <div class="archive__item-excerpt">{{ post.excerpt | markdownify }}</div>
