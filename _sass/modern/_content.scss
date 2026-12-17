@@ -58,7 +58,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Section markers: a small diamond keeps the paper-like rhythm without numbers.
+   Section markers: a small accent dot keeps the paper-like rhythm without numbers.
    -------------------------------------------------------------------------- */
 
 .page__content h1,
@@ -77,13 +77,12 @@
 .archive > h2:not(.page__title)::before {
   content: "";
   display: inline-block;
-  width: 0.48em;
-  height: 0.48em;
+  width: 0.34em;
+  height: 0.34em;
   margin-right: 0.72em;
-  border-radius: 1px;
+  border-radius: 50%;
   background-color: var(--accent);
-  transform: rotate(45deg);
-  vertical-align: 0.08em;
+  vertical-align: 0.16em;
 }
 
 .page__content h3 {

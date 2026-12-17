@@ -134,13 +134,12 @@
 .category-section__title::before {
   content: "";
   display: inline-block;
-  width: 0.48em;
-  height: 0.48em;
+  width: 0.34em;
+  height: 0.34em;
   margin-right: 0.72em;
-  border-radius: 1px;
+  border-radius: 50%;
   background-color: var(--accent);
-  transform: rotate(45deg);
-  vertical-align: 0.08em;
+  vertical-align: 0.16em;
 }
 
 /* --------------------------------------------------------------------------
